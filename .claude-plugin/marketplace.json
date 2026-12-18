@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "pierre-bourdeau",
+  "description": "Outils Claude Code de Pierre Bourdeau pour ses sites clients Lumos for Astro.",
+  "owner": { "name": "Pierre Bourdeau", "url": "https://github.com/pierre-bourdeau" },
+  "plugins": [
+    {
+      "name": "site-kit",
+      "description": "Couche Claude des sites clients : skills, agents de revue, hooks qualité et serveurs MCP.",
+      "source": "./plugin",
+      "category": "development"
+    }
+  ]
+}

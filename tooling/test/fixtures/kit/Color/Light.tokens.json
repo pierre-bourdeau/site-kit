@@ -1,0 +1,1 @@
+{ "Text": { "$type": "color", "$value": { "hex": "#111111", "alpha": 1 }, "$extensions": { "com.figma.aliasData": { "targetVariableSetName": "Primitives", "targetVariableName": "Color/Ink" } } } }

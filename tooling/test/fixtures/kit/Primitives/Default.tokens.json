@@ -1,0 +1,1 @@
+{ "Color": { "Ink": { "$type": "color", "$value": { "hex": "#111111", "alpha": 1 } }, "Paper": { "$type": "color", "$value": { "hex": "#FAFAFA", "alpha": 1 } } } }

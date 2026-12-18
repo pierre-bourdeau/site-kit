@@ -1,0 +1,7 @@
+{
+  "name": "site-kit",
+  "description": "Couche Claude des sites clients Lumos for Astro : skills, agents de revue, hooks qualité et serveurs MCP.",
+  "version": "0.1.0",
+  "author": { "name": "Pierre Bourdeau", "url": "https://github.com/pierre-bourdeau" },
+  "license": "MIT"
+}
