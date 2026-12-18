@@ -45,7 +45,7 @@ claude plugin validate plugin
 
 ## État
 
-Version 0.1.0. Le paquet n'est pas encore publié sur npm : en attendant, le Template le référence en `file:../site-kit/tooling`.
+Version 0.1.0, publiée sur npm : [`@pierre-bourdeau/site-tooling`](https://www.npmjs.com/package/@pierre-bourdeau/site-tooling).
 
 ## Licence
 
